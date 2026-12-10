@@ -12,9 +12,11 @@
   <a href="mailto:shruu.s2311@gmail.com">Email</a>
 </div>
 
-## Hi, I’m Shruti Shinde
+## About me
 
-I build web interfaces for complex information, from tracing the history of digital evidence to making sense of emergency reports from the field.
+I’m Shruti Shinde, a B.Tech student in Computer Science and Engineering (AI & ML) at VIT Pune. I build projects in applied AI, cybersecurity, and data analytics, with a focus on making complex information easier to investigate and act on.
+
+My team presented **ResQIntel AI**, an offline-first emergency response platform, at the **CuriousPARC Grand Finale**. I also completed a **Data Analyst internship at Bluestock Fintech** and developed my practical cybersecurity skills through capture-the-flag events, including **Kurukshetra CTF** and **Sea of Secrets**.
 
 ## Featured projects
 
