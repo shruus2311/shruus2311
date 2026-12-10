@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/orbit.webp" alt="Shruti, @shruus2311, beside a luminous orbit" width="100%">
   <br><br>
-  <strong>Digital forensics · Applied AI · Interactive web apps</strong>
+  <strong>Applied AI · Cybersecurity · Data analytics</strong>
   <br><br>
   <a href="#featured-projects">Featured projects</a>
   &nbsp;·&nbsp;
@@ -14,32 +14,30 @@
 
 ## About me
 
-I’m Shruti Shinde, a B.Tech student in Computer Science and Engineering (AI & ML) at VIT Pune. I build projects in applied AI, cybersecurity, and data analytics, with a focus on making complex information easier to investigate and act on.
+I’m **Shruti Shinde**, a B.Tech student in Computer Science and Engineering (AI & ML) at **VIT Pune**. I build software that helps people interpret complex data, from emergency field reports to digital evidence.
 
-My team presented **ResQIntel AI**, an offline-first emergency response platform, at the **CuriousPARC Grand Finale**. I also completed a **Data Analyst internship at Bluestock Fintech** and developed my practical cybersecurity skills through capture-the-flag events, including **Kurukshetra CTF** and **Sea of Secrets**.
+I completed a **Data Analyst internship at Bluestock Fintech** and practice cybersecurity through capture-the-flag events, including **Kurukshetra CTF** and **Sea of Secrets**.
 
 ## Featured projects
 
-### ForenTrace · Digital evidence provenance
+### ResQIntel AI
 
-A digital forensics workspace for tracing evidence lineage and reviewing chain of custody. It combines an interactive 3D provenance graph with tools for inspecting evidence and verifying its integrity.
+**Presented at the CuriousPARC Grand Finale.** My team built an offline-first decision-support platform that brings text, voice, images, and location data into one workflow so emergency responders can review field reports together.
+
+`FastAPI` · `TypeScript` · `Computer vision` · `NLP` · `GIS`
+
+[Live demo](https://ai-emergency-response-theta.vercel.app) · [Source code](https://github.com/shruus2311/ai-emergency-response) · [Finale recap](https://www.linkedin.com/feed/update/urn:li:activity:7518210228610433025/)
+
+### ForenTrace
+
+A digital forensics workspace for tracing where evidence came from and how it changed hands. An interactive 3D graph visualizes evidence lineage alongside tools for reviewing chain of custody and checking artifact integrity.
 
 `React` · `TypeScript` · `Three.js`
 
-[View repository](https://github.com/shruus2311/forenTrace) · [Open demo](https://forentrace.vercel.app)
+[Live demo](https://forentrace.vercel.app) · [Source code](https://github.com/shruus2311/forenTrace)
 
-### ResQIntel AI · Emergency response intelligence
+### Surprise Website
 
-An offline-first decision-support project that brings text, voice, images, and location data into one workflow for reviewing field reports and coordinating response.
+A small interactive web project built with TypeScript and Vite.
 
-`TypeScript` · `FastAPI` · `Multimodal AI`
-
-[View repository](https://github.com/shruus2311/ai-emergency-response) · [Open demo](https://ai-emergency-response-theta.vercel.app)
-
-### Surprise Website · Creative web project
-
-A small TypeScript and Vite project with a live web demo.
-
-`TypeScript` · `Vite`
-
-[View repository](https://github.com/shruus2311/surprise-website) · [Open demo](https://surprise-website-apex-d93d.vercel.app)
+[Live demo](https://surprise-website-apex-d93d.vercel.app) · [Source code](https://github.com/shruus2311/surprise-website)
